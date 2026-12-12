@@ -9,5 +9,33 @@
   "harness_revision": "84009d86218d9cbd7ae39fa138402d8f2b212e07",
   "repository": "lean4human-staging/L4H-20261212-224939-BFF0-AdditiveDisplacementForSignedIntervals",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "5f17056b75c1f74113eebc62928a7fa58562d5389f4ec4fd4764b6320e0f27ae",
+      "source": {
+        "revision": "9311b47b4450bd9ebcf9d8b1ff87427b79077b66",
+        "path": "README.md",
+        "sha256": "94fccb29ab72b337149f1cd48f464d9d5422e545ff5bca7c1515737c1467ff60",
+        "authors": [
+          "Lean4Human contributors"
+        ],
+        "locator": "https://github.com/the-omega-institute/lean4human/blob/80ebbf672278f36116087db17fd6470ee2a0686b/api/tests/publishing.rs#L72-L91 (fixture)",
+        "prior_credit": "This staging example applies the standard distributive law for integer multiplication over addition."
+      },
+      "reading": {
+        "en": {
+          "statement": "For all integers $v,t_1,t_2$, prove that $v(t_1+t_2)=vt_1+vt_2$.",
+          "title": "Staging check for additive displacement",
+          "value": "The total displacement of two signed intervals can be computed from the sum of the increments."
+        },
+        "zh": {
+          "statement": "对任意整数速度 $v$ 和两个带符号的整数时间增量 $t_1,t_2$，证明 $v(t_1+t_2)=vt_1+vt_2$。",
+          "title": "预发布验收：位移可加性",
+          "value": "两个带符号的时间增量对应的位移之和，等于以同一速度在总时间增量内产生的位移。"
+        }
+      }
+    }
+  }
 }
