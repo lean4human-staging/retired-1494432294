@@ -1,0 +1,75 @@
+{
+  "clauses": [
+    {
+      "excerpt": "For all integers $v,t_1,t_2$, prove that $v(t_1+t_2)=vt_1+vt_2$.",
+      "id": "displacement",
+      "lean_fragment": "∀ v t₁ t₂ : Int, v * (t₁ + t₂) = v * t₁ + v * t₂",
+      "source": "README.md"
+    }
+  ],
+  "environment": {
+    "lean_toolchain": "leanprover/lean4:v4.35.0",
+    "mathlib_revision": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+  },
+  "kind": "written-result",
+  "producer_operation": "site-publication-65adf253f54f5f6fd35e345b1fe3ec037465147e",
+  "reading": {
+    "en": {
+      "contribution": "The statement expresses the equality for arbitrary signed integer inputs in Lean.",
+      "credit": "The Lean4Human publication fixture uses the distributive law for integers.",
+      "motivation": "A constant velocity makes it possible to combine the displacements of two consecutive signed time increments.",
+      "statement": "For all integers $v,t_1,t_2$, prove that $v(t_1+t_2)=vt_1+vt_2$.",
+      "title": "Staging check for additive displacement at constant velocity"
+    },
+    "zh": {
+      "contribution": "Lean 命题明确了速度和两个时间增量都可取任意整数。",
+      "credit": "本题来自 Lean4Human 发布测试样例，应用了整数乘法对加法的分配律。",
+      "motivation": "在匀速运动中，可以将两段带符号的时间增量合并计算位移。",
+      "statement": "对任意整数速度 $v$ 和两个带符号的整数时间增量 $t_1,t_2$，证明 $v(t_1+t_2)=vt_1+vt_2$。",
+      "title": "预发布验收：匀速运动的位移可加性"
+    }
+  },
+  "repository": "lean4human-staging/L4H-20261212-224939-BFF0-AdditiveDisplacementForSignedIntervals",
+  "review_scope": {
+    "boundary_cases": "Zero velocity, negative increments, cancellation of two opposite increments, and two zero increments all remain in scope.",
+    "correspondence": {
+      "conclusion": "The equality states that multiplying the sum of times by v yields precisely the sum of the two individual products.",
+      "correspondence": "The target is the single quantified identity in the frozen source and in the cited fixture. It introduces no positivity restriction or approximation.",
+      "definitions": "The three integer variables represent velocity and the two increments. Multiplication in Int computes signed displacement.",
+      "hypotheses": "One variable v is shared across the three products, so the same velocity applies to the entire trajectory and each part.",
+      "reviewer": "site-review-aQ58vg7DV0jXwV6Mm6KdSyX-hdBrK6P0nOGN5FamTXc",
+      "scope": "The only claim is additivity for two signed integer time increments at fixed integer velocity, without an assertion about distances or acceleration.",
+      "source_statement": "The original statement gives exactly the distributive identity for one constant integer velocity over two signed time increments."
+    },
+    "dependencies": "The file imports Mathlib and uses integer arithmetic and equality. The target needs no physical model beyond constant velocity.",
+    "domains": "All three universally quantified variables range over the integers. The expression uses ordinary unbounded integer arithmetic.",
+    "nonvacuity": "No side conditions restrict the variables. For example v = 2 and increments 1 and 3 give displacement 8.",
+    "preparer": "site-publication-65adf253f54f5f6fd35e345b1fe3ec037465147e",
+    "reviewer": "site-review-aQ58vg7DV0jXwV6Mm6KdSyX-hdBrK6P0nOGN5FamTXc",
+    "source_sha256": "e4d25f21cfbdff055e9646415dbaf6c929c4ee2617b46a8a021774db27ff59dd",
+    "target_digest": "5f17056b75c1f74113eebc62928a7fa58562d5389f4ec4fd4764b6320e0f27ae"
+  },
+  "schema": "mathesis.paper-target-proposal.v1",
+  "source": {
+    "authors": [
+      "Lean4Human contributors"
+    ],
+    "locator": "https://github.com/the-omega-institute/lean4human/blob/80ebbf672278f36116087db17fd6470ee2a0686b/api/tests/publishing.rs#L72-L91 (fixture)",
+    "path": "README.md",
+    "prior_credit": "This staging example applies the standard distributive law for integer multiplication over addition.",
+    "revision": "65adf253f54f5f6fd35e345b1fe3ec037465147e",
+    "sha256": "e4d25f21cfbdff055e9646415dbaf6c929c4ee2617b46a8a021774db27ff59dd"
+  },
+  "source_digest": "e4d25f21cfbdff055e9646415dbaf6c929c4ee2617b46a8a021774db27ff59dd",
+  "sources": {
+    "README.md": {
+      "sha256": "e4d25f21cfbdff055e9646415dbaf6c929c4ee2617b46a8a021774db27ff59dd"
+    }
+  },
+  "target": {
+    "lean": "import Mathlib\n\ndef wishpool_target_prop : Prop :=\n  ∀ v t₁ t₂ : Int, v * (t₁ + t₂) = v * t₁ + v * t₂\n",
+    "state": "preparing",
+    "target_digest": "5f17056b75c1f74113eebc62928a7fa58562d5389f4ec4fd4764b6320e0f27ae"
+  },
+  "target_id": "proposition"
+}

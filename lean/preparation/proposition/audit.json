@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "Zero velocity, negative increments, cancellation of two opposite increments, and two zero increments all remain in scope.",
+      "clause": "displacement",
+      "conclusion": "The equality states that multiplying the sum of times by v yields precisely the sum of the two individual products.",
+      "definitions": "The three integer variables represent velocity and the two increments. Multiplication in Int computes signed displacement.",
+      "dependencies": "The file imports Mathlib and uses integer arithmetic and equality. The target needs no physical model beyond constant velocity.",
+      "hypotheses": "One variable v is shared across the three products, so the same velocity applies to the entire trajectory and each part.",
+      "nonvacuity": "No side conditions restrict the variables. For example v = 2 and increments 1 and 3 give displacement 8.",
+      "quantifiers": "All three universally quantified variables range over the integers. The expression uses ordinary unbounded integer arithmetic.",
+      "scope_and_credit": "The example is attributed to the Lean4Human contributors and the cited fixture explicitly names distributivity as the prior result.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "f8f098ce307aa7c0cdfba70db00761be6dfe8034d34dff230e3894c610be1973",
+  "repository": "lean4human-staging/L4H-20261212-224939-BFF0-AdditiveDisplacementForSignedIntervals",
+  "reviewer_operation": "site-review-aQ58vg7DV0jXwV6Mm6KdSyX-hdBrK6P0nOGN5FamTXc",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "I compared the pinned bilingual manuscript with the referenced Lean4Human test fixture and the exact Target.lean definition. Both specify a single universally quantified equality with the same signed integer velocity in all three products. Neither language asks for a separate construction or any further statement.",
+  "source_digest": "e4d25f21cfbdff055e9646415dbaf6c929c4ee2617b46a8a021774db27ff59dd",
+  "target_id": "proposition"
+}
